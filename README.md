@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Employee Management System
 
 A RESTful Employee Management backend built with Java 21, Spring Boot 4, Gradle, Spring Data JPA and MySQL. Docker, Jenkins and Kubernetes starter files are included.
@@ -94,3 +95,7 @@ kubectl apply -f k8s/app.yaml
 ```
 
 For a real deployment, use managed database services, externally managed secrets, resource requests/limits, TLS, monitoring, backups, and a registry-hosted immutable image tag.
+=======
+# employee-management-system
+Project
+>>>>>>> caccedf8edf742a87b25b65543de8910139f3dae
