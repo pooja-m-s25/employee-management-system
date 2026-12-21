@@ -1,4 +1,3 @@
-
 pipeline {
     agent any
 
@@ -34,11 +33,6 @@ pipeline {
     }
 
     post {
-        always {
-            junit allowEmptyResults: true,
-                  testResults: 'build/test-results/test/*.xml'
-        }
-
         success {
             echo 'Employee Management System pipeline completed successfully!'
         }
