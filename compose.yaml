@@ -12,7 +12,7 @@ services:
     volumes:
       - employee_mysql_data:/var/lib/mysql
     healthcheck:
-      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "employee_user", "--password=change_me"]
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "employee_user", "--password=Employee@123"]
       interval: 10s
       timeout: 5s
       retries: 10
